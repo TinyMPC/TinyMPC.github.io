@@ -35,7 +35,7 @@ TinyMPC is an open-source solver tailored for convex model-predictive control th
 
 To build the controller for a Crazyflie, start with [TinyMPC on Crazyflie](https://github.com/TinyMPC/tinympc-crazyflie).
 
-The [original ICRA 2024 firmware](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware) is available from the [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [A²R Lab sandbox](https://github.com/A2R-Lab/tinympc-crazyflie) hosts ongoing experiments.
+The [original ICRA 2024 firmware](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware) is available from the [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/).
 
 ### Dynamic obstacle avoidance
 

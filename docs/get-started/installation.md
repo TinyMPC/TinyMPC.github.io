@@ -5,11 +5,11 @@ description: Install TinyMPC
 
 # Installing TinyMPC
 
-A python interface is available that allows for [direct usage](./examples.md/#setup-problem) of TinyMPC. The interface can also be used to [generate C++ code](./examples.md/#code-generation) and an associated python module which allows for quick testing before integrating the generated code with your project. We provide examples for a few robots and have [firmware](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware) for running TinyMPC on the Crazyflie 2.1 quadrotor.
+Use the [Python interface](https://github.com/TinyMPC/tinympc-python) to [set up a problem](./examples.md#set-up-problem) or [generate C++ code](./examples.md#code-generation) for an embedded target. The [core solver](https://github.com/TinyMPC/TinyMPC) also builds directly from source.
 
-Source code is [here](https://github.com/TinyMPC/TinyMPC). Check out the [Python](https://github.com/TinyMPC/tinympc-python) interface repository for implementation details.
+For Crazyflie hardware, follow the [controller build and configuration guide](https://github.com/TinyMPC/tinympc-crazyflie).
 
-Visit our [GitHub Discussions](https://github.com/TinyMPC/discussions) page for any questions related to the solver!
+Ask questions in [GitHub Discussions](https://github.com/orgs/TinyMPC/discussions).
 
 ---
 

@@ -124,4 +124,4 @@ There are also several community-developed implementations of this algorithm: [R
 
 Numerical benchmarks against other solvers on microcontrollers are available at [this repository](https://github.com/RoboticExplorationLab/mcu-solver-benchmarks).
 
-Crazyflie firmware with TinyMPC is available at [this repository](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware).
+The [TinyMPC Crazyflie controller](https://github.com/TinyMPC/tinympc-crazyflie) runs as an out-of-tree application on Bitcraze firmware.

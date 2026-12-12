@@ -35,7 +35,7 @@ TinyMPC is an open-source solver tailored for convex model-predictive control th
 
 To build the controller for a Crazyflie, start with [TinyMPC on Crazyflie](https://github.com/TinyMPC/tinympc-crazyflie).
 
-For the original ICRA 2024 experiments, see the [Robotic Exploration Lab firmware](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware). The [A²R Lab research sandbox](https://github.com/A2R-Lab/tinympc-crazyflie) hosts ongoing experiments.
+The [original ICRA 2024 firmware](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware) is available from the [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [A²R Lab sandbox](https://github.com/A2R-Lab/tinympc-crazyflie) hosts ongoing experiments.
 
 ### Dynamic obstacle avoidance
 
@@ -102,6 +102,8 @@ TinyMPC outperforms state-of-the-art solvers in terms of speed and memory footpr
 
 ## Made by
 
+TinyMPC was originally developed at the [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [Accessible and Accelerated Robotics Lab (A²R Lab)](https://a2r-lab.org/) at Dartmouth College now maintains and develops the project.
+
 <!-- First row: Khai, Sam, Ishaan -->
 <div style="display: flex;">
     <div style="flex: 1;">
@@ -158,9 +160,17 @@ TinyMPC outperforms state-of-the-art solvers in terms of speed and memory footpr
     </div>
 </div>
 
-<!-- Third row: Brian and Zac (centered with proper sizing) -->
-<div style="display: flex; justify-content: center;">
-    <div style="flex: 0 0 33.33%; max-width: 33.33%;">
+<!-- Third row: Charles, Brian, Zac -->
+<div style="display: flex;">
+    <div style="flex: 1;">
+        <p align="center">
+            <a href="https://www.linkedin.com/in/charles-chen-pi314159265" target="_blank" rel="noopener"><img width="60%" src="media/contributors/charles_chen.jpg" alt="Charles Chen on LinkedIn" /></a>
+        </p>
+        <h4 align="center">
+            Charles Chen
+        </h4>
+    </div>
+    <div style="flex: 1;">
         <p align="center">
             <a href="https://brianplancher.com/" target="_blank"><img style="border-radius: 0%;" width="60%" src="media/contributors/brian_plancher.png" /></a>
         </p>
@@ -168,7 +178,7 @@ TinyMPC outperforms state-of-the-art solvers in terms of speed and memory footpr
             Prof. Brian Plancher
         </h4>
     </div>
-    <div style="flex: 0 0 33.33%; max-width: 33.33%;">
+    <div style="flex: 1;">
         <p align="center">
             <a href="https://www.linkedin.com/in/zacmanchester/" target="_blank"><img style="border-radius: 0%;" width="60%" src="media/contributors/zac_manchester.jpg" /></a>
         </p>
@@ -208,7 +218,7 @@ TinyMPC outperforms state-of-the-art solvers in terms of speed and memory footpr
 ```
 ```latex
 @inproceedings{tinysdp,
-      title={TinySDP: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics}, 
+      title={{TinySDP}: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics},
       author={Ishaan Mahajan and Jon Arrizabalaga and Andrea Grillo and Fausto Vega and James Anderson and Zachary Manchester and Brian Plancher},
       booktitle={Robotics: Science and Systems (RSS)},
       year={2026},

@@ -5,11 +5,11 @@ description: Install TinyMPC
 
 # Installing TinyMPC
 
-Use the [Python interface](https://github.com/TinyMPC/tinympc-python) to [set up a problem](./examples.md#set-up-problem) or [generate C++ code](./examples.md#code-generation) for an embedded target. The [core solver](https://github.com/TinyMPC/TinyMPC) also builds directly from source.
+Use the [Python interface](https://github.com/TinyMPC/tinympc-python) to [set up a problem](./examples.md#set-up-problem) or [generate C++ code](./examples.md#code-generation) for an embedded target. You can test the generated code in Python before deploying it. The [core solver](https://github.com/TinyMPC/TinyMPC) also builds directly from source.
 
 For Crazyflie hardware, follow the [controller build and configuration guide](https://github.com/TinyMPC/tinympc-crazyflie).
 
-Ask questions in [GitHub Discussions](https://github.com/orgs/TinyMPC/discussions).
+Visit our [GitHub Discussions](https://github.com/orgs/TinyMPC/discussions) page for any questions related to the solver!
 
 ---
 
